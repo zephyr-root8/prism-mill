@@ -1,2 +1,5 @@
 # prism-mill
-Lightweight Rust utilities and helpers (prism-mill)
+
+Lightweight `Rust` utilities maintained by @zephyr-root8.
+
+- Focus: Keeps side projects small enough to finish.
